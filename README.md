@@ -1,7 +1,7 @@
 Try it here:
 https://yanamal.github.io/JSWorld/enter/
 
-Or watch this 3-minute demo/pitch:
+Or watch this 2-minute demo/pitch:
 https://www.youtube.com/watch?v=xuNFjoxorYM
 
 
